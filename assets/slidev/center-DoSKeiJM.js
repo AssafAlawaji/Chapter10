@@ -1,0 +1,1 @@
+import{o as t,a as o,b as s,al as c}from"../modules/vue-D0nWySXb.js";import{_ as a}from"../index-DexGMRkk.js";const r={},n={class:"slidev-layout center h-full grid place-content-center"},l={class:"my-auto"};function d(e,_){return t(),o("div",n,[s("div",l,[c(e.$slots,"default")])])}const m=a(r,[["render",d]]);export{m as I};
